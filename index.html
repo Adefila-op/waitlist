@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creator Waitlist - Join Our Community</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-content">
+                <div class="logo">Creator</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#waitlist">Join</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Curate Your Loyal Community as a Creator</h1>
+                <p class="hero-subtitle">And sell anything and receive payment instantly</p>
+                
+                <!-- Waitlist Form -->
+                <div id="waitlist" class="waitlist-form-container">
+                    <form id="waitlistForm" class="waitlist-form">
+                        <div class="form-group">
+                            <input 
+                                type="text" 
+                                id="name" 
+                                placeholder="Your Name" 
+                                required
+                            />
+                        </div>
+                        <div class="form-group">
+                            <input 
+                                type="email" 
+                                id="email" 
+                                placeholder="your@email.com" 
+                                required
+                            />
+                        </div>
+                        <button type="submit" class="cta-button">Join the Waitlist</button>
+                    </form>
+                    <p class="form-note">🎉 Be among the first to access our platform</p>
+                </div>
+            </div>
+
+            <!-- Floating decoration -->
+            <div class="hero-decoration"></div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features">
+            <h2>Why Join Now?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>Build Community</h3>
+                    <p>Connect with your loyal followers and create lasting relationships</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Instant Payment</h3>
+                    <p>Receive payments instantly from your sales with no delays</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛍️</div>
+                    <h3>Sell Anything</h3>
+                    <p>Digital products, merchandise, services - unlimited possibilities</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Analytics</h3>
+                    <p>Track your sales and audience growth with powerful insights</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Creator Platform. All rights reserved.</p>
+            <p>Early access coming soon</p>
+        </footer>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🎉 Thank You!</h2>
+            </div>
+            <p>You've been added to our waitlist. We'll notify you as soon as we launch!</p>
+            <button class="close-modal" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
